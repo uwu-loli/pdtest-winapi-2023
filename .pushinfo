@@ -1,0 +1,7 @@
+{
+  "name": "pdtest-winapi-2023",
+  "tech": "winapi",
+  "year": 2023,
+  "commitDate": "14-08-2023-15-33-25",
+  "description": "Утилиты для детектирования процессов и DLL-инжектов"
+}
